@@ -18,8 +18,8 @@
 Production-ready **TypeScript Model Context Protocol (MCP) server** for **Flux 4 / FLUX.4** on BeatAPI (`POST /v1/images/tasks`, default model `flux-3.1-image`). Supports both **stdio** (Claude Desktop, Claude Code, Cursor, Windsurf, Cline, Glama) and **Streamable HTTP** (`/mcp`) with built-in `Idempotency-Key` protection, local file uploads via `POST /v1/files`, and zero-key offline pricing inspection.
 
 - **Model Page & Docs:** [beatapi.io/flux-3-1-image-api](https://beatapi.io/flux-3-1-image-api)
-- **66+ Verified Prompt Gallery (EN/ZH/JA):** [beatapi.io/flux-3-1-prompts](https://beatapi.io/flux-3-1-prompts)
-- **Official Launch & SDK 3.8.0 Guide:** [What Is FLUX 3.1 Image? Fast vs Quality Modes, Pricing & Prompts](https://beatapi.io/blog/what-is-flux-3-1-image)
+- **Verified Prompt Gallery:** [beatapi.io/flux-3-1-prompts](https://beatapi.io/flux-3-1-prompts)
+- **In-Depth Guide & Benchmarks:** [What Is FLUX 3.1 Image? Fast vs Quality Modes, Pricing & Prompts](https://beatapi.io/blog/what-is-flux-3-1-image)
 - **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
 - **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 
@@ -64,7 +64,7 @@ Failed or moderation-blocked jobs are refunded automatically on BeatAPI. Pay-as-
 
 | Tool | BeatAPI Endpoint | Description |
 | --- | --- | --- |
-| `flux4_generate_image` | `POST /v1/images/tasks` | Generate 1K, 2K, or 4K PNG/JPEG images from text across 11 aspect ratios. |
+| `flux4_generate_image` | `POST /v1/images/tasks` | Generate 1K/2K/4K images (JPEG/PNG) from text across 14 aspect ratios. |
 | `flux4_edit_image` | `POST /v1/images/tasks` | Edit, relight, or remix 1 to 10 reference images in 1K–4K resolution. |
 | `flux4_get_task` | `GET /v1/tasks/{task_id}` | Fetch task status, usage receipt, and final image URL (optional `wait_until_done`). |
 | `flux4_upload_file` | `POST /v1/files` | Upload a local PNG/JPEG/WebP file (≤50 MB) and receive a public HTTPS URL. |
@@ -81,7 +81,7 @@ Failed or moderation-blocked jobs are refunded automatically on BeatAPI. Pay-as-
   "mcpServers": {
     "flux-4": {
       "command": "npx",
-      "args": ["-y", "github:BeatAPI/flux-4-mcp"],
+      "args": ["-y", "@beatapi/flux-4-mcp"],
       "env": {
         "BEATAPI_API_KEY": "sk-your-beatapi-key"
       }
@@ -93,7 +93,7 @@ Failed or moderation-blocked jobs are refunded automatically on BeatAPI. Pay-as-
 ### 2. Claude Code CLI
 
 ```bash
-claude mcp add flux-4 -e BEATAPI_API_KEY=sk-your-beatapi-key -- npx -y github:BeatAPI/flux-4-mcp
+claude mcp add flux-4 -e BEATAPI_API_KEY=sk-your-beatapi-key -- npx -y @beatapi/flux-4-mcp
 ```
 
 ### 3. Run Locally from Source (stdio & Streamable HTTP)
