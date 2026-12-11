@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "flux-4": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:BeatAPI/flux-4-mcp"
+      ],
+      "env": {
+        "BEATAPI_API_KEY": "sk-your-beatapi-key"
+      }
+    }
+  }
+}

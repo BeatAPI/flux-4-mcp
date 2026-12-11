@@ -1,0 +1,17 @@
+{
+  "name": "flux-4-mcp",
+  "description": "BeatAPI MCP server for Flux 4 (flux-3.1-image) in Cursor, Claude, Windsurf, and any MCP client.",
+  "version": "1.1.0",
+  "author": {
+    "name": "BeatAPI",
+    "url": "https://beatapi.io"
+  },
+  "homepage": "https://beatapi.io/flux-3-1-image-api",
+  "repository": "https://github.com/BeatAPI/flux-4-mcp",
+  "license": "MIT",
+  "categories": [
+    "AI",
+    "Image Generation",
+    "MCP"
+  ]
+}

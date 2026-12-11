@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BeatAPI/flux-4-mcp",
+  "title": "Flux 4 & FLUX 3.1 Image MCP — BeatAPI",
+  "description": "Flux 4 MCP on BeatAPI: live FLUX 3.1 Image (Fast $0.015 / Quality $0.03, up to 4K, 10 free refs).",
+  "websiteUrl": "https://beatapi.io/flux-3-1-image-api",
+  "icons": [
+    {
+      "src": "https://beatapi.io/logo-light.png",
+      "mimeType": "image/png",
+      "theme": "light"
+    },
+    {
+      "src": "https://beatapi.io/logo-dark.png",
+      "mimeType": "image/png",
+      "theme": "dark"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/BeatAPI/flux-4-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://beatapi.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <BEATAPI_API_KEY> from https://beatapi.io/dashboard/apikeys",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
